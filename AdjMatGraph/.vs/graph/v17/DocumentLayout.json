@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\USER\\Documents\\\uB370\uAD6C\\data-structure-lab-2026\\AdjMatGraph\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BA1F9066-4A80-41EF-9E27-3A6A556A176D}|graph\\graph.vcxproj|C:\\Users\\USER\\Documents\\\uB370\uAD6C\\data-structure-lab-2026\\AdjMatGraph\\graph\\AdjMatGraph.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{BA1F9066-4A80-41EF-9E27-3A6A556A176D}|graph\\graph.vcxproj|solutionrelative:graph\\AdjMatGraph.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{BA1F9066-4A80-41EF-9E27-3A6A556A176D}|graph\\graph.vcxproj|C:\\Users\\USER\\Documents\\\uB370\uAD6C\\data-structure-lab-2026\\AdjMatGraph\\graph\\WGraphMST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA1F9066-4A80-41EF-9E27-3A6A556A176D}|graph\\graph.vcxproj|solutionrelative:graph\\WGraphMST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BA1F9066-4A80-41EF-9E27-3A6A556A176D}|graph\\graph.vcxproj|C:\\Users\\USER\\Documents\\\uB370\uAD6C\\data-structure-lab-2026\\AdjMatGraph\\graph\\AdjMatGraph.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{BA1F9066-4A80-41EF-9E27-3A6A556A176D}|graph\\graph.vcxproj|solutionrelative:graph\\AdjMatGraph.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{BA1F9066-4A80-41EF-9E27-3A6A556A176D}|graph\\graph.vcxproj|C:\\Users\\USER\\Documents\\\uB370\uAD6C\\data-structure-lab-2026\\AdjMatGraph\\graph\\WGraphMST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA1F9066-4A80-41EF-9E27-3A6A556A176D}|graph\\graph.vcxproj|solutionrelative:graph\\WGraphMST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA1F9066-4A80-41EF-9E27-3A6A556A176D}|graph\\graph.vcxproj|C:\\Users\\USER\\Documents\\\uB370\uAD6C\\data-structure-lab-2026\\AdjMatGraph\\graph\\AdjMatGraph.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA1F9066-4A80-41EF-9E27-3A6A556A176D}|graph\\graph.vcxproj|solutionrelative:graph\\AdjMatGraph.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -31,28 +35,40 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "AdjMatGraph.cpp",
-              "DocumentMoniker": "C:\\Users\\USER\\Documents\\\uB370\uAD6C\\data-structure-lab-2026\\AdjMatGraph\\graph\\AdjMatGraph.cpp",
-              "RelativeDocumentMoniker": "graph\\AdjMatGraph.cpp",
-              "ToolTip": "C:\\Users\\USER\\Documents\\\uB370\uAD6C\\data-structure-lab-2026\\AdjMatGraph\\graph\\AdjMatGraph.cpp",
-              "RelativeToolTip": "graph\\AdjMatGraph.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Title": "WGraphMST.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\Documents\\\uB370\uAD6C\\data-structure-lab-2026\\AdjMatGraph\\graph\\WGraphMST.cpp",
+              "RelativeDocumentMoniker": "graph\\WGraphMST.cpp",
+              "ToolTip": "C:\\Users\\USER\\Documents\\\uB370\uAD6C\\data-structure-lab-2026\\AdjMatGraph\\graph\\WGraphMST.cpp",
+              "RelativeToolTip": "graph\\WGraphMST.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-05-15T00:21:34.751Z",
+              "WhenOpened": "2026-05-29T00:59:31.4Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "WGraphMST.h",
+              "DocumentMoniker": "C:\\Users\\USER\\Documents\\\uB370\uAD6C\\data-structure-lab-2026\\AdjMatGraph\\graph\\WGraphMST.h",
+              "RelativeDocumentMoniker": "graph\\WGraphMST.h",
+              "ToolTip": "C:\\Users\\USER\\Documents\\\uB370\uAD6C\\data-structure-lab-2026\\AdjMatGraph\\graph\\WGraphMST.h",
+              "RelativeToolTip": "graph\\WGraphMST.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-29T00:59:14.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "AdjMatGraph.h",
               "DocumentMoniker": "C:\\Users\\USER\\Documents\\\uB370\uAD6C\\data-structure-lab-2026\\AdjMatGraph\\graph\\AdjMatGraph.h",
               "RelativeDocumentMoniker": "graph\\AdjMatGraph.h",
               "ToolTip": "C:\\Users\\USER\\Documents\\\uB370\uAD6C\\data-structure-lab-2026\\AdjMatGraph\\graph\\AdjMatGraph.h",
               "RelativeToolTip": "graph\\AdjMatGraph.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-05-15T00:20:51.532Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-15T00:20:51.532Z"
             }
           ]
         }
