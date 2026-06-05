@@ -116,23 +116,42 @@ public:
 };
 
 class WGraphMST : public AdjMatGraph {
+private:
+    int getMinVertex(bool selected[], int dist[]) {
+        int minv = -1;
+        int mindist = INF;
+
+        for (int v = 0; v < size; v++) {
+            if (!selected[v] && dist[v] < mindist) {
+                mindist = dist[v];
+                minv = v;
+            }
+        }
+
+        return minv;
+    }
+
 public:
     void load(const char* filename) {
-        FILE* fp = fopen(filename, "r");
+        FILE* fp = nullptr;
 
-        if (fp == NULL) {
-            printf("파일 열기 실패\n");
+        fopen_s(&fp, filename, "r");
+
+        if (fp == nullptr) {
+            printf("WGraphMST::load에서 파일 열기 실패: %s\n", filename);
             return;
         }
+
+        printf("WGraphMST::load에서 파일 열기 성공\n");
 
         reset();
 
         int n;
-        fscanf(fp, "%d", &n);
+        fscanf_s(fp, "%d", &n);
 
         for (int i = 0; i < n; i++) {
             char ch;
-            fscanf(fp, " %c", &ch);
+            fscanf_s(fp, " %c", &ch, 1);
             insertVertex(ch);
         }
 
@@ -140,7 +159,7 @@ public:
 
         for (int i = 0; i < n; i++) {
             for (int j = 0; j < n; j++) {
-                fscanf(fp, "%d", &weight);
+                fscanf_s(fp, "%d", &weight);
 
                 if (weight == 0)
                     setEdge(i, j, INF);
@@ -150,6 +169,41 @@ public:
         }
 
         fclose(fp);
+    }
+
+    void Prim(int s) {
+        bool selected[MAX_VTXS];
+        int dist[MAX_VTXS];
+
+        for (int i = 0; i < size; i++) {
+            selected[i] = false;
+            dist[i] = INF;
+        }
+
+        dist[s] = 0;
+
+        for (int i = 0; i < size; i++) {
+            int u = getMinVertex(selected, dist);
+
+            if (u == -1 || dist[u] == INF) {
+                printf("연결되지 않은 그래프입니다.\n");
+                return;
+            }
+
+            selected[u] = true;
+
+            printf("%c ", getVertex(u));
+
+            for (int v = 0; v < size; v++) {
+                if (getEdge(u, v) != INF) {
+                    if (!selected[v] && getEdge(u, v) < dist[v]) {
+                        dist[v] = getEdge(u, v);
+                    }
+                }
+            }
+        }
+
+        printf("\n");
     }
 
     void Kruskal() {

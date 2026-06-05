@@ -129,6 +129,7 @@
   <ItemGroup>
     <ClInclude Include="AdjMatGraph.h" />
     <ClInclude Include="WGraphMST.h" />
+    <ClInclude Include="WGraphDijkstra.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="WGraphMST.cpp" />
