@@ -46,8 +46,7 @@
               "RelativeToolTip": "graph\\WGraphDijkstra.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAGcAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-06-05T00:47:54.061Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-05T00:47:54.061Z"
             },
             {
               "$type": "Document",
@@ -72,8 +71,7 @@
               "RelativeToolTip": "graph\\WGraphMST.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-05-29T00:59:14.613Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-29T00:59:14.613Z"
             },
             {
               "$type": "Document",
@@ -85,8 +83,7 @@
               "RelativeToolTip": "graph\\AdjMatGraph.h",
               "ViewState": "AgIAADYAAAAAAAAAAAAAAFcAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-05-15T00:20:51.532Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-15T00:20:51.532Z"
             }
           ]
         }
